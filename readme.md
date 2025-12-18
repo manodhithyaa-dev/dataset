@@ -62,8 +62,8 @@ This project aims to build a **centralized, culturally aware, low‑bandwidth‑
 
 ```
 root/
-├── client/              # React frontend
-├── server/              # Node.js backend
+├── frontend/              # React frontend
+├── backend/              # Node.js backend
 ├── ai/                  # Python AI models & scripts
 ├── datasets/            # Public / synthetic datasets
 ├── docs/                # Documentation
@@ -88,17 +88,17 @@ root/
 ### Frontend
 
 ```bash
-cd client
+cd frontend
 npm install
-npm start
+npm run dev
 ```
 
 ### Backend
 
 ```bash
-cd server
+cd backend
 npm install
-node server.js
+npm run dev
 ```
 
 ### AI Models
